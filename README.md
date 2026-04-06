@@ -7,7 +7,7 @@
 Selected among **150 out of 18,000+** for the KAUST Academy AI Specialization.
 Based in Riyadh 🇸🇦
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ajlanalajlan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ajlan-alajlan-064297292)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ajlanalajlan12@gmail.com)
 
 </div>
