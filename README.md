@@ -63,9 +63,9 @@ Based in Riyadh 🇸🇦
 
 <div align="center">
 
-![Ajlan's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
+![Ajlan's GitHub stats](https://github-readme-stats.vercel.app/api?username=AjlanAlajlan70&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AjlanAlajlan70&layout=compact&theme=github_dark&hide_border=true)
 
 </div>
 
