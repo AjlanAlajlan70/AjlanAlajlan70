@@ -57,20 +57,6 @@ Based in Riyadh 🇸🇦
 | **FridgeChef** | Computer vision recipe finder — snap your fridge, get a recipe | React · TypeScript · FastAPI · PyTorch |
 | **Rateon** | Aggregates tech product ratings from multiple sources with live pricing | React · TypeScript |
 
----
-
-### github stats
-
-<div align="center">
-
-![Ajlan's GitHub stats](https://github-readme-stats.vercel.app/api?username=AjlanAlajlan70&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AjlanAlajlan70&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 <sub>always building something</sub>
 </div>
