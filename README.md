@@ -16,10 +16,10 @@ Based in Riyadh 🇸🇦
 
 ### about me
 
-- 🎓 Software Engineering @ King Saud University — GPA 4.97/5.00
+- 🎓 Software Engineering @ King Saud University 
 - 🤖 KAUST Academy AI Specialization — completed with Distinction (ML, CV, Deep Learning)
 - 🧪 AI Research at ICTP, Italy — part of the KAUST Academy program
-- 🏗️ Built and shipped AI products at a real estate tech startup
+  
 
 ---
 
